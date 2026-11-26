@@ -7,8 +7,24 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <PackageId>VkRadio.WebTools.WebGrabber</PackageId>
+    <Version>0.0.1</Version>
+    <Authors>vkradio</Authors>
+    <Description>WebGrabber utilities to read partially structured data from some types of websites</Description>
+    <PackageProjectUrl>https://github.com/vkradio/VkRadio.WebTools</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/vkradio/VkRadio.WebTools</RepositoryUrl>
+    <PackageTags>web parser;web grabber; web tool</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
   <ItemGroup>
-    <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
+    <PackageReference Include="HtmlAgilityPack" />
   </ItemGroup>
   
   <ItemGroup>
